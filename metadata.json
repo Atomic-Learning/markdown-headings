@@ -1,22 +1,17 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Markdown: Headings",
+    "slug": "markdown-headings",
+    "description": "A description of how include headings within a Markdown document.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "markdown"
     ],
-    "duration": 0,
+    "duration": 1,
     "prerequisites": [
-        "",
-        ""
+        "markdown-text"
     ],
     "related": [
-        "",
-        ""
     ]
 }
